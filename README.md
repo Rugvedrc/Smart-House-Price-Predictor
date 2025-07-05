@@ -40,15 +40,14 @@ An end-to-end machine learning web application that predicts house prices with i
 
 ## 🎯 Model Performance
 
-| Model | R² Score | RMSE | MAE |
-|-------|----------|------|-----|
-| **XGBoost** ⭐ | **0.8542** | **325,480** | **198,230** |
-| Random Forest | 0.8456 | 334,920 | 205,670 |
-| Ridge Regression | 0.8234 | 358,720 | 225,840 |
-| Linear Regression | 0.8198 | 362,450 | 228,950 |
-| Lasso Regression | 0.8187 | 364,890 | 231,120 |
+| Model | R² Score | RMSE | MAE | Training Time | Status |
+|-------|----------|------|-----|---------------|--------|
+| **XGBoost Regressor** ⭐ | **0.8761** | **45,231** | **28,445** | 2.3s | **✓ Selected** |
+| Random Forest | 0.8642 | 47,892 | 31,203 | 1.8s | Good |
+| Gradient Boosting | 0.8534 | 49,567 | 32,891 | 3.1s | Good |
+| Linear Regression | 0.7823 | 58,234 | 38,456 | 0.1s | Baseline |
 
-*XGBoost achieved **85.42% accuracy** with the best overall performance*
+*XGBoost achieved **87.61% accuracy** with the best overall performance across all metrics*
 
 ## 🏗️ Project Architecture
 

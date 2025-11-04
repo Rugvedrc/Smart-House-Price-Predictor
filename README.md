@@ -239,9 +239,9 @@ Built with passion for machine learning and real estate technology. This project
 
 ## 📞 Contact & Collaboration
 
-- **GitHub**: [Your GitHub Profile](https://github.com/Rugvedrc)
-- **LinkedIn**: [Your LinkedIn Profile](https://linkedin.com/in/rugvedchandekar)
-- **Email**: rugved.rc1@gmail.com
+- **GitHub**: [GitHub Profile](https://github.com/Rugvedrc)
+- **LinkedIn**: [LinkedIn Profile](https://linkedin.com/in/rugvedchandekar)
+- **Email**: rugvedchandekar@gmail.com
 
 ---
 

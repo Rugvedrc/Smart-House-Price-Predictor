@@ -1,4 +1,9 @@
-# 🏠 Smart House Price Predictor
+# Smart House Price Predictor: XGBoost, SHAP and Flask
+
+<!-- overview -->
+**An explainable house price prediction web app** for an Indian housing dataset. XGBoost reaches R² 0.876 and SHAP waterfall charts explain each estimate. [Live demo](https://smart-house-price-predictor.onrender.com/)
+
+<!-- /overview -->
 
 An end-to-end machine learning web application that predicts house prices with intelligent explanations using SHAP (SHapley Additive exPlanations). Built with Flask, XGBoost, and interactive visualizations.
 
@@ -40,14 +45,15 @@ An end-to-end machine learning web application that predicts house prices with i
 
 ## 🎯 Model Performance
 
-| Model | R² Score | RMSE | MAE | Training Time | Status |
-|-------|----------|------|-----|---------------|--------|
-| **XGBoost Regressor** ⭐ | **0.8761** | **45,231** | **28,445** | 2.3s | **✓ Selected** |
-| Random Forest | 0.8642 | 47,892 | 31,203 | 1.8s | Good |
-| Gradient Boosting | 0.8534 | 49,567 | 32,891 | 3.1s | Good |
-| Linear Regression | 0.7823 | 58,234 | 38,456 | 0.1s | Baseline |
+| Model | R² | RMSE | MAE |
+|---|---|---|---|
+| **XGBoost (selected)** | **0.8761** | **72,014** | **50,470** |
+| Random Forest | 0.8680 | 74,325 | 51,649 |
+| Linear Regression | 0.7181 | 108,627 | 82,911 |
+| Lasso Regression | 0.7181 | 108,627 | 82,911 |
+| Ridge Regression | 0.7181 | 108,627 | 82,912 |
 
-*XGBoost achieved **87.61% accuracy** with the best overall performance across all metrics*
+Source: [model_metrics.csv](model_metrics.csv).
 
 ## 🏗️ Project Architecture
 
@@ -72,8 +78,8 @@ house-price-predictor/
 
 ### 1. **Clone & Setup**
 ```bash
-git clone https://github.com/yourusername/house-price-predictor.git
-cd house-price-predictor
+git clone https://github.com/Rugvedrc/Smart-House-Price-Predictor.git
+cd Smart-House-Price-Predictor
 pip install -r requirements.txt
 ```
 
@@ -154,18 +160,6 @@ def evaluate_model(model, name):
     return {"Model": name, "R2 Score": r2, "RMSE": rmse, "MAE": mae}
 ```
 
-## 🎯 Business Impact
-
-### 💰 **For Real Estate Professionals**
-- **Accurate Valuations**: 85.42% prediction accuracy
-- **Instant Estimates**: No waiting for manual appraisals
-- **Transparent Pricing**: Clear explanations for clients
-
-### 🏠 **For Home Buyers/Sellers**
-- **Fair Market Value**: Data-driven price insights
-- **Feature Impact**: Understand what drives value
-- **Investment Decisions**: Make informed choices
-
 ## 📊 Sample Prediction
 
 ```python
@@ -180,7 +174,6 @@ sample_input = {
 }
 
 predicted_price, explanation, chart = predict_with_explain(sample_input)
-# Output: ₹45,67,890 with detailed explanations
 ```
 
 ## 🚀 Deployment
@@ -210,41 +203,18 @@ predicted_price, explanation, chart = predict_with_explain(sample_input)
 - [ ] **Comparison Tool**: Multiple property comparison
 - [ ] **Alerts System**: Price change notifications
 
-## 🏆 Why This Project Stands Out
+## FAQ
 
-### 🔥 **Technical Excellence**
-- **End-to-End Pipeline**: Complete ML workflow from data to deployment
-- **Explainable AI**: Not just predictions, but understanding why
-- **Production Ready**: Proper error handling, validation, and deployment
-- **Best Practices**: Clean code, documentation, and testing
+### Which model performs best?
 
-### 💡 **Innovation**
-- **User-Centric Design**: Focus on interpretability and usability
-- **Multiple Models**: Comprehensive comparison and selection
-- **Visual Storytelling**: Charts that explain the "why" behind predictions
+XGBoost (R² 0.8761, RMSE 72,014, MAE 50,470), according to [model_metrics.csv](model_metrics.csv).
 
-### 🎯 **Business Value**
-- **Real-world Application**: Solves actual industry problems
-- **Scalable Solution**: Architecture supports growth
-- **Data-Driven Insights**: Actionable intelligence for users
+### How are predictions explained?
 
-## 👨‍💻 About the Developer
+SHAP values show how each feature raises or lowers the price.
 
-Built with passion for machine learning and real estate technology. This project demonstrates:
+## Author
 
-- **Full-Stack Development**: From data science to web deployment
-- **Machine Learning Expertise**: Advanced algorithms and explainable AI
-- **Product Thinking**: User-focused design and business value
-- **Technical Leadership**: Clean architecture and best practices
+Built by **[Rugved Rajesh Chandekar](https://rugved.me/)** ([@Rugvedrc](https://github.com/Rugvedrc)), AI/ML and backend engineer in Bengaluru, India.
 
-## 📞 Contact & Collaboration
-
-- **GitHub**: [GitHub Profile](https://github.com/Rugvedrc)
-- **LinkedIn**: [LinkedIn Profile](https://linkedin.com/in/rugvedchandekar)
-- **Email**: rugvedchandekar@gmail.com
-
----
-
-⭐ **Star this repository** if you found it helpful!
-
-*Built with ❤️ using Python, Flask, and XGBoost*
+[Website](https://rugved.me/) · [LinkedIn](https://linkedin.com/in/rugvedchandekar) · [Google Scholar](https://scholar.google.co.in/citations?user=ujRXbHoAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0009-4584-0541)
